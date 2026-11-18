@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Gustavo Anzola MuñozTébar | Cardiología Clínica, Prevención y Bioética</title>
-    <meta name="description" content="Un Latido con Sentido: Ciencia, Prevención y Bioética. Guía práctica de salud cardiovascular y herramienta interactiva El Semáforo de mis Hábitos. Dr. Gustavo Anzola MuñozTébar, Centro Médico La Fe, Isla de Margarita.">
+    <title>Dr. Gustavo Anzola MuñozTébar | Calculadora SCORE2-LA, Cardiología Clínica y Bioética</title>
+    <meta name="description" content="Conoce el Ritmo de tu Corazón: Calculadora de Riesgo Cardiovascular SCORE2-LA para América Latina. Manifiesto ético, prevención y consulta en Centro Médico La Fe, Isla de Margarita.">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +24,7 @@
         </div>
     </div>
 
-    <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
     <header class="header">
         <div class="container nav-container">
             <a href="#" class="logo">
@@ -37,10 +37,11 @@
             </a>
             <nav class="nav-links">
                 <a href="#inicio">Inicio</a>
+                <a href="#score2" class="nav-highlight">🫀 Calculadora SCORE2-LA</a>
                 <a href="#manifiesto">Manifiesto</a>
                 <a href="#pilares">Bioética</a>
                 <a href="#guia-prevencion">Guía Práctica</a>
-                <a href="#semaforo" class="nav-highlight">🚦 Semáforo de Hábitos</a>
+                <a href="#reflexiones">Reflexiones</a>
                 <a href="#servicios">Servicios</a>
                 <a href="https://wa.me/584143954757?text=Hola%20Dr.%20Gustavo%20Anzola,%20deseo%20agendar%20una%20consulta%20cardiol%C3%B3gica" target="_blank" class="btn-cita-header">Agendar Cita</a>
             </nav>
@@ -54,19 +55,19 @@
                 <div class="badge-motto">✨ Un Latido con Sentido: Ciencia, Prevención y Bioética</div>
                 <h1>Cuidar el corazón es un acto de respeto por la <span>vida y la dignidad humana</span></h1>
                 <p class="hero-desc">
-                    Más de cuatro décadas consagrados a la cardiología clínica en la Isla de Margarita. Una medicina fundamentada en la mejor evidencia científica, la prevención cuaternaria y el empoderamiento ético de cada ciudadano.
+                    Más de cuatro décadas consagrados a la cardiología clínica en la Isla de Margarita. Una medicina rigurosa fundamentada en el modelo validado <strong>SCORE2-LA</strong>, la prevención cuaternaria y el empoderamiento ético de cada persona.
                 </p>
                 <div class="hero-actions">
-                    <a href="#semaforo" class="btn-semaforo-hero">
-                        🚦 Evalúa tus Hábitos en el Semáforo
+                    <a href="#score2" class="btn-score-hero">
+                        📊 Evalúa tu Riesgo SCORE2-LA (10 Años)
                     </a>
                     <a href="https://wa.me/584143954757?text=Hola%20Dr.%20Gustavo%20Anzola,%20deseo%20agendar%20una%20consulta%20cardiol%C3%B3gica" target="_blank" class="btn-whatsapp">
                         💬 WhatsApp Citas
                     </a>
                 </div>
                 <div class="hero-badges">
-                    <span class="badge-pill">✓ +40 Años en Margarita</span>
-                    <span class="badge-pill">✓ Ex Presidente FVC</span>
+                    <span class="badge-pill">✓ Modelo Validado SCORE2-LA</span>
+                    <span class="badge-pill">✓ Privacidad Total (Cálculo Local)</span>
                     <span class="badge-pill">✓ Centro Médico La Fe</span>
                 </div>
             </div>
@@ -84,7 +85,7 @@
                     </div>
                     <div class="info-row">
                         <span class="info-title">Enfoque:</span>
-                        <span class="info-val">Prevención & Bioética Aplicada</span>
+                        <span class="info-val">SCORE2-LA & Bioética Clínica</span>
                     </div>
                     <div class="info-row">
                         <span class="info-title">Atención:</span>
@@ -97,6 +98,194 @@
                     <a href="https://wa.me/584161945611?text=Hola%20Dr.%20Gustavo%20Anzola,%20deseo%20solicitar%20informaci%C3%B3n%20sobre%20citas" target="_blank" class="btn-secondary-wa">
                         Escribir al 0416-194.56.11
                     </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALCULADORA SCORE2-LA: CONOCE EL RITMO DE TU CORAZÓN -->
+    <section id="score2" class="score-section">
+        <div class="container">
+            <div class="score-calculator-card">
+                <div class="score-header">
+                    <div class="model-badge">Algoritmo Clínico Epidemiológico</div>
+                    <h2>Conoce el Ritmo de tu Corazón</h2>
+                    <h3 class="score-subtitle">Calculadora de Riesgo Cardiovascular a 10 Años (Modelo SCORE2-LA)</h3>
+                    <p class="score-desc">
+                        Herramienta de precisión matemática calibrada específicamente bajo el estándar <strong>SCORE2-LA para América Latina</strong>. Estima la probabilidad de presentar un evento cardiovascular mayor (infarto de miocardio o ACV) en los próximos 10 años, categorizado éticamente según tu grupo de edad.
+                    </p>
+                    <div class="privacy-notice">
+                        🔒 <strong>Bioética de Datos y Privacidad Absoluta:</strong> Todo el cálculo matemático ocurre de forma 100% local en tu navegador. Ningún dato clínico se envía ni se almacena en ningún servidor; se destruyen al cerrar esta página.
+                    </div>
+                </div>
+
+                <form id="score2-form" onsubmit="calcularSCORE2(event)" class="score-steps-flow">
+                    <!-- PASO 1: PERFIL SOCIODEMOGRÁFICO -->
+                    <div class="calc-step-box">
+                        <div class="step-badge">Paso 1</div>
+                        <h4>Perfil Sociodemográfico</h4>
+                        <div class="step-grid-2">
+                            <div class="form-field">
+                                <label for="score-edad">Edad (Años)</label>
+                                <select id="score-edad" required class="select-styled">
+                                    <option value="">Selecciona tu edad</option>
+                                    <optgroup label="Adultos (SCORE2 estándar: 40 a 69 años)">
+                                        <!-- Generado de 40 a 69 -->
+                                        <option value="40">40 años</option>
+                                        <option value="41">41 años</option>
+                                        <option value="42">42 años</option>
+                                        <option value="43">43 años</option>
+                                        <option value="44">44 años</option>
+                                        <option value="45">45 años</option>
+                                        <option value="46">46 años</option>
+                                        <option value="47">47 años</option>
+                                        <option value="48">48 años</option>
+                                        <option value="49">49 años</option>
+                                        <option value="50" selected>50 años</option>
+                                        <option value="51">51 años</option>
+                                        <option value="52">52 años</option>
+                                        <option value="53">53 años</option>
+                                        <option value="54">54 años</option>
+                                        <option value="55">55 años</option>
+                                        <option value="56">56 años</option>
+                                        <option value="57">57 años</option>
+                                        <option value="58">58 años</option>
+                                        <option value="59">59 años</option>
+                                        <option value="60">60 años</option>
+                                        <option value="61">61 años</option>
+                                        <option value="62">62 años</option>
+                                        <option value="63">63 años</option>
+                                        <option value="64">64 años</option>
+                                        <option value="65">65 años</option>
+                                        <option value="66">66 años</option>
+                                        <option value="67">67 años</option>
+                                        <option value="68">68 años</option>
+                                        <option value="69">69 años</option>
+                                    </optgroup>
+                                    <optgroup label="Adultos Mayores (Módulo SCORE2-OP: 70 a 89 años)">
+                                        <option value="70">70 años</option>
+                                        <option value="71">71 años</option>
+                                        <option value="72">72 años</option>
+                                        <option value="73">73 años</option>
+                                        <option value="74">74 años</option>
+                                        <option value="75">75 años</option>
+                                        <option value="76">76 años</option>
+                                        <option value="77">77 años</option>
+                                        <option value="78">78 años</option>
+                                        <option value="79">79 años</option>
+                                        <option value="80">80 años</option>
+                                        <option value="81">81 años</option>
+                                        <option value="82">82 años</option>
+                                        <option value="83">83 años</option>
+                                        <option value="84">84 años</option>
+                                        <option value="85">85 años o más</option>
+                                    </optgroup>
+                                </select>
+                                <span class="field-hint">Algoritmo calibrado para personas entre 40 y 89 años.</span>
+                            </div>
+
+                            <div class="form-field">
+                                <label>Sexo Biológico</label>
+                                <div class="toggle-buttons-group">
+                                    <label class="toggle-btn-label">
+                                        <input type="radio" name="sexo" value="hombre" checked required>
+                                        <span class="btn-toggle-styled">👨 Hombre</span>
+                                    </label>
+                                    <label class="toggle-btn-label">
+                                        <input type="radio" name="sexo" value="mujer" required>
+                                        <span class="btn-toggle-styled">👩 Mujer</span>
+                                    </label>
+                                </div>
+                                <span class="field-hint">🌎 Región: América Latina (calibración automática de fondo).</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PASO 2: ESTADO DE TABAQUISMO -->
+                    <div class="calc-step-box">
+                        <div class="step-badge">Paso 2</div>
+                        <h4>Hábito Tabáquico</h4>
+                        <p class="step-intro-text">El modelo SCORE2 penaliza fuertemente el tabaquismo activo en la sobrevida arterial:</p>
+                        <div class="toggle-buttons-group large-toggles">
+                            <label class="toggle-btn-label">
+                                <input type="radio" name="tabaquismo" value="0" checked required>
+                                <span class="btn-toggle-styled large-toggle">
+                                    <span class="toggle-icon">🚭</span>
+                                    <strong>No Fumador</strong>
+                                    <small>Nunca ha fumado o lo dejó hace más de 1 año</small>
+                                </span>
+                            </label>
+                            <label class="toggle-btn-label">
+                                <input type="radio" name="tabaquismo" value="1" required>
+                                <span class="btn-toggle-styled large-toggle alert-toggle">
+                                    <span class="toggle-icon">🚬</span>
+                                    <strong>Fumador Actual</strong>
+                                    <small>Fuma cigarrillos habitualmente</small>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- PASO 3: PARÁMETROS CLÍNICOS -->
+                    <div class="calc-step-box">
+                        <div class="step-badge">Paso 3</div>
+                        <h4>Parámetros Clínicos (Presión y Perfil Lipídico)</h4>
+                        <div class="step-grid-3">
+                            <!-- Sistólica -->
+                            <div class="form-field">
+                                <label for="score-pas">
+                                    Presión Sistólica (PAS)
+                                    <span class="val-badge" id="pas-display">125 mmHg</span>
+                                </label>
+                                <input type="range" id="score-pas" min="100" max="180" step="1" value="125" oninput="actualizarPAS(this.value)">
+                                <div class="slider-labels">
+                                    <span>100</span>
+                                    <span>120</span>
+                                    <span>140</span>
+                                    <span>160</span>
+                                    <span>180 mmHg</span>
+                                </div>
+                                <span class="field-hint">Si no la recuerda con exactitud, coloque el promedio de sus tomas habituales.</span>
+                            </div>
+
+                            <!-- Colesterol Total -->
+                            <div class="form-field">
+                                <label for="col-total">Colesterol Total (mg/dL)</label>
+                                <input type="number" id="col-total" min="120" max="350" value="200" required class="input-styled" oninput="calcularNoHDL()">
+                                <span class="field-hint">Valor típico: 150 a 240 mg/dL.</span>
+                            </div>
+
+                            <!-- Colesterol HDL -->
+                            <div class="form-field">
+                                <label for="col-hdl">Colesterol HDL ("Bueno")</label>
+                                <input type="number" id="col-hdl" min="20" max="110" value="50" required class="input-styled" oninput="calcularNoHDL()">
+                                <span class="field-hint">Valor típico: 35 a 65 mg/dL.</span>
+                            </div>
+                        </div>
+
+                        <!-- CÁLCULO VISUAL DE NO-HDL -->
+                        <div class="no-hdl-live-box">
+                            💡 <strong>Eje Central SCORE2-LA:</strong> Colesterol No-HDL calculado automáticamente = 
+                            <span id="no-hdl-val">150</span> mg/dL (Colesterol Total − HDL).
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-calcular-score">
+                        📊 Evaluar mi Riesgo Cardiovascular (SCORE2-LA)
+                    </button>
+                </form>
+
+                <!-- PANTALLA DE RESULTADOS DEL SCORE2-LA -->
+                <div id="score2-resultado" class="score-result-panel" style="display: none;">
+                    <!-- Rellenado dinámicamente con JavaScript -->
+                </div>
+
+                <!-- DESCARGO DE RESPONSABILIDAD BIOÉTICO -->
+                <div class="score-disclaimer">
+                    <p>
+                        ⚖️ <strong>El Vínculo de Transparencia (Descargo de Responsabilidad):</strong> 
+                        Esta herramienta utiliza el modelo matemático validado <em>SCORE2-LA</em> para estimación epidemiológica regional con fines estrictamente educativos. No constituye un diagnóstico médico, no sustituye la valoración clínica integral de su cardiólogo ni dicta de forma autónoma el inicio de terapias farmacológicas.
+                    </p>
                 </div>
             </div>
         </div>
@@ -229,7 +418,7 @@
                     A veces pensamos que proteger el corazón exige transformaciones radicales, dietas costosas o extenuantes rutinas de gimnasio. La ciencia médica nos enseña lo contrario: <strong>la verdadera prevención se construye con pequeñas decisiones diarias</strong> que respetan tu ritmo de vida y tu entorno.
                 </p>
                 <div class="endotelio-callout">
-                    💡 <strong>Proteger tu salud cardiometabólica</strong> significa cuidar el <em>endotelio</em> (la capa interna de tus arterias), controlar la inflamación y ayudar a tu cuerpo a gestionar la energía sin saturarse. Aquí tienes un plan de acción práctico, realista y sostenible.
+                    💡 <strong>Proteger tu salud cardiometabólica</strong> significa cuidar el <em>endotelio</em> (la capa interna de tus arterias), controlar la inflamación y ayudar a tu cuerpo a gestionar la energía sin saturarse.
                 </div>
             </div>
 
@@ -239,27 +428,16 @@
                     <div class="guia-card-header">
                         <span class="guia-card-icon">🥗</span>
                         <div>
-                            <span class="guia-step">Paso 01</span>
+                            <span class="guia-step">Pilar 01</span>
                             <h3>Alimentación Consciente</h3>
                             <span class="guia-motto">Sumar en lugar de restar</span>
                         </div>
                     </div>
-                    <p class="guia-intro">
-                        En lugar de centrarte en lo que tienes "prohibido" comer, el enfoque moderno propone llenar tu plato de protectores naturales:
-                    </p>
                     <ul class="guia-list">
-                        <li>
-                            <strong>El poder del color:</strong> Llena la mitad de tu plato con vegetales frescos o cocidos. Los colores representan antioxidantes que protegen tus arterias del estrés oxidativo.
-                        </li>
-                        <li>
-                            <strong>Grasas amigas:</strong> Sustituye grasas saturadas por opciones que eleven tu colesterol HDL ("bueno"), como aguacate, frutos secos y aceite de oliva.
-                        </li>
-                        <li>
-                            <strong>Proteína y fibra local:</strong> Prioriza el pescado (fuente de Omega-3) y los granos (lentejas, caraotas, garbanzos). La fibra ralentiza la absorción del azúcar, protegiendo al páncreas de picos de insulina.
-                        </li>
-                        <li>
-                            <strong>El enemigo silencioso:</strong> Reduce progresivamente los productos ultraprocesados y bebidas azucaradas. No es eliminar por obligación, sino espaciar conscientemente su consumo.
-                        </li>
+                        <li><strong>El poder del color:</strong> Llena la mitad de tu plato con vegetales frescos o cocidos para proteger del estrés oxidativo.</li>
+                        <li><strong>Grasas amigas:</strong> Sustituye grasas saturadas por opciones que eleven tu colesterol HDL (aguacate, frutos secos, aceite de oliva).</li>
+                        <li><strong>Proteína y fibra local:</strong> Prioriza pescado (Omega-3) y granos (lentejas, caraotas) para evitar picos de insulina.</li>
+                        <li><strong>El enemigo silencioso:</strong> Espacia conscientemente el consumo de ultraprocesados y bebidas azucaradas.</li>
                     </ul>
                 </div>
 
@@ -268,24 +446,15 @@
                     <div class="guia-card-header">
                         <span class="guia-card-icon">🚭</span>
                         <div>
-                            <span class="guia-step">Paso 02</span>
+                            <span class="guia-step">Pilar 02</span>
                             <h3>Decir No al Tabaco</h3>
                             <span class="guia-motto">El paso más contundente</span>
                         </div>
                     </div>
-                    <p class="guia-intro">
-                        El tabaquismo es el enemigo más agresivo de tus arterias. <strong>No existe un nivel seguro de consumo de cigarrillo:</strong>
-                    </p>
                     <ul class="guia-list">
-                        <li>
-                            <strong>Daño inmediato:</strong> Cada bocanada introduce toxinas que inflaman instantáneamente las paredes de tus vasos sanguíneos, acelerando placas de ateroma y endureciendo arterias.
-                        </li>
-                        <li>
-                            <strong>Efecto multiplicador:</strong> Si ya existe sobrepeso, presión alta o azúcar elevada, el tabaco multiplica exponencialmente el riesgo de que una placa se rompa y cause infarto o ACV.
-                        </li>
-                        <li>
-                            <strong>El beneficio de parar:</strong> Al dejar de fumar, tus arterias recuperan elasticidad y dilatación de forma progresiva. El riesgo cardiovascular desciende significativamente desde el primer año.
-                        </li>
+                        <li><strong>Daño inmediato:</strong> Cada bocanada inflama los vasos sanguíneos y acelera placas de ateroma.</li>
+                        <li><strong>Efecto multiplicador:</strong> Con presión alta o sobrepeso, el tabaco multiplica exponencialmente el riesgo de infarto o ACV.</li>
+                        <li><strong>Recuperación progresiva:</strong> Al dejar de fumar, el riesgo cardiovascular desciende significativamente desde el primer año.</li>
                     </ul>
                 </div>
 
@@ -294,24 +463,15 @@
                     <div class="guia-card-header">
                         <span class="guia-card-icon">🍷</span>
                         <div>
-                            <span class="guia-step">Paso 03</span>
+                            <span class="guia-step">Pilar 03</span>
                             <h3>Moderación Real</h3>
                             <span class="guia-motto">El impacto oculto del alcohol</span>
                         </div>
                     </div>
-                    <p class="guia-intro">
-                        El consumo frecuente y/o excesivo de alcohol sabotea directamente tu equilibrio cardiometabólico:
-                    </p>
                     <ul class="guia-list">
-                        <li>
-                            <strong>Toxicidad metabólica:</strong> El alcohol aporta calorías vacías que el hígado transforma rápidamente en triglicéridos, empeorando la dislipidemia aterogénica y sobrecargando el páncreas.
-                        </li>
-                        <li>
-                            <strong>Presión y ritmo cardíaco:</strong> El consumo excesivo eleva de forma sostenida la presión arterial y aumenta el riesgo de arritmias cardíacas.
-                        </li>
-                        <li>
-                            <strong>Elección consciente:</strong> La prevención no siempre exige abstinencia absoluta, pero sí una moderación estricta. Evita consumos elevados que saturan los sistemas de desintoxicación y agreden al músculo cardíaco.
-                        </li>
+                        <li><strong>Toxicidad metabólica:</strong> El hígado transforma calorías de alcohol en triglicéridos, sobrecargando el páncreas.</li>
+                        <li><strong>Presión y ritmo:</strong> El exceso eleva sostenidamente la presión arterial y detona arritmias.</li>
+                        <li><strong>Elección consciente:</strong> Evita consumos elevados que saturan los sistemas de desintoxicación cardíaca.</li>
                     </ul>
                 </div>
 
@@ -320,24 +480,15 @@
                     <div class="guia-card-header">
                         <span class="guia-card-icon">🚶</span>
                         <div>
-                            <span class="guia-step">Paso 04</span>
+                            <span class="guia-step">Pilar 04</span>
                             <h3>Movimiento Funcional</h3>
                             <span class="guia-motto">Rompe el sedentarismo</span>
                         </div>
                     </div>
-                    <p class="guia-intro">
-                        El ejercicio no solo quema calorías; es el medicamento más potente para activar los transportadores de glucosa y bajar la resistencia a la insulina:
-                    </p>
                     <ul class="guia-list">
-                        <li>
-                            <strong>La regla de los 30 minutos:</strong> Caminar a paso alegre 30 minutos, 5 días a la semana, reduce drásticamente el riesgo de infarto de miocardio.
-                        </li>
-                        <li>
-                            <strong>Movimiento invisible:</strong> Suma movimiento a tu día a día: sube por escaleras, camina mientras hablas por teléfono o estaciónate un poco más lejos.
-                        </li>
-                        <li>
-                            <strong>Pausas activas:</strong> Si trabajas sentado, levántate cada hora por 2 minutos para estirarte o caminar. Esto reactiva la circulación y la función endotelial.
-                        </li>
+                        <li><strong>Regla de los 30 minutos:</strong> Caminar a paso ligero o rápido 30 min, 5 veces a la semana, reduce drásticamente el riesgo de infarto.</li>
+                        <li><strong>Movimiento invisible:</strong> Sube escaleras y camina mientras hablas por teléfono.</li>
+                        <li><strong>Pausas activas:</strong> Levántate cada hora por 2 minutos si trabajas sentado para reactivar el endotelio.</li>
                     </ul>
                 </div>
 
@@ -346,157 +497,122 @@
                     <div class="guia-card-header">
                         <span class="guia-card-icon">😴</span>
                         <div>
-                            <span class="guia-step">Paso 05</span>
+                            <span class="guia-step">Pilar 05</span>
                             <h3>Descanso Reparador</h3>
                             <span class="guia-motto">Gestión del estrés diario</span>
                         </div>
                     </div>
-                    <p class="guia-intro">
-                        El estrés crónico y la falta de sueño elevan el cortisol y la adrenalina, hormonas que aumentan la presión arterial y descontrolan el azúcar:
-                    </p>
                     <ul class="guia-list">
-                        <li>
-                            <strong>Higiene del sueño:</strong> Duerme entre 7 y 8 horas continuas. Apaga las pantallas (teléfono, TV) al menos 30 minutos antes; la luz azul altera la melatonina.
-                        </li>
-                        <li>
-                            <strong>Respira consciente:</strong> Dedica solo 5 minutos al día a respirar profundamente (inhala en 4 segundos, retén 4 y exhala en 4). Activa el sistema parasimpático, bajando el pulso y relajando tus arterias.
-                        </li>
+                        <li><strong>Higiene del sueño:</strong> Duerme 7 a 8 horas continuas y apaga pantallas 30 minutos antes.</li>
+                        <li><strong>Respiración consciente:</strong> 5 minutos diarios inhalando en 4s, reteniendo en 4s y exhalando en 4s para relajar las arterias.</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- HERRAMIENTA INTERACTIVA: EL SEMÁFORO DE MIS HÁBITOS -->
-    <section id="semaforo" class="semaforo-section">
+    <!-- ═══════════════════════════════════════════════════════════════
+         SECCIÓN: REFLEXIONES — PREVENCIÓN Y BIOÉTICA
+         CÓMO AGREGAR UN NUEVO ARTÍCULO:
+           1. Copie uno de los bloques <article class="reflexion-card"> ... </article>
+           2. Péguelo al inicio de la lista (antes del primer <article>)
+           3. Actualice: data-categoria, el badge, la fecha, el título,
+              el extracto y el contenido dentro del <div class="reflexion-modal-body">
+         ═══════════════════════════════════════════════════════════════ -->
+    <section id="reflexiones" class="reflexiones-section">
         <div class="container">
-            <div class="semaforo-box">
-                <div class="semaforo-intro">
-                    <span class="badge-tool">🛠️ Herramienta Interactiva</span>
-                    <h2>El Semáforo de mis Hábitos</h2>
-                    <p class="tool-desc">
-                        Para ayudarte a evaluar tu punto de partida sin juzgarte. Responde estas 5 preguntas breves sobre tu rutina actual y obtén una orientación médica ética, veraz y personalizada.
-                    </p>
-                </div>
-
-                <form id="semaforo-form" onsubmit="handleSemaforo(event)" class="semaforo-interactive-form">
-                    <!-- Pregunta 1: Tabaco -->
-                    <div class="pregunta-card">
-                        <label class="pregunta-label">
-                            <span class="q-icon">🚭</span> 1. ¿Fumas cigarrillo o utilizas vaporizadores?
-                        </label>
-                        <div class="opciones-grid">
-                            <label class="opcion-radio">
-                                <input type="radio" name="tabaco" value="0" required>
-                                <span>No fumo / Nunca he fumado</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="tabaco" value="1">
-                                <span>Lo dejé hace menos de 1 año o vapeo ocasionalmente</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="tabaco" value="3">
-                                <span>Fumo cigarrillos o vapeo a diario</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <!-- Pregunta 2: Alcohol -->
-                    <div class="pregunta-card">
-                        <label class="pregunta-label">
-                            <span class="q-icon">🍷</span> 2. ¿Cómo es tu consumo de bebidas alcohólicas?
-                        </label>
-                        <div class="opciones-grid">
-                            <label class="opcion-radio">
-                                <input type="radio" name="alcohol" value="0" required>
-                                <span>No consumo o es muy esporádico (1 trago ocasional)</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="alcohol" value="1">
-                                <span>Consumo social moderado en fines de semana</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="alcohol" value="2">
-                                <span>Consumo frecuente o episodios de consumo elevado</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <!-- Pregunta 3: Movimiento / Ejercicio -->
-                    <div class="pregunta-card">
-                        <label class="pregunta-label">
-                            <span class="q-icon">🚶</span> 3. ¿Cuánto movimiento o actividad física realizas por semana?
-                        </label>
-                        <div class="opciones-grid">
-                            <label class="opcion-radio">
-                                <input type="radio" name="actividad" value="0" required>
-                                <span>Camino a paso alegre o me ejercito al menos 150 min semanales</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="actividad" value="1">
-                                <span>Hago algo de movimiento, pero paso muchas horas sentado</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="actividad" value="2">
-                                <span>Sedentarismo casi total en mi día a día</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <!-- Pregunta 4: Alimentación -->
-                    <div class="pregunta-card">
-                        <label class="pregunta-label">
-                            <span class="q-icon">🥗</span> 4. ¿Cómo compones habitualmente tus comidas principales?
-                        </label>
-                        <div class="opciones-grid">
-                            <label class="opcion-radio">
-                                <input type="radio" name="alimentacion" value="0" required>
-                                <span>Muchos vegetales, granos, pescado y pocas bebidas azucaradas</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="alimentacion" value="1">
-                                <span>A veces como saludable, pero consumo ultraprocesados con frecuencia</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="alimentacion" value="2">
-                                <span>Consumo diario de frituras, refrescos y comida ultraprocesada</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <!-- Pregunta 5: Descanso y Estrés -->
-                    <div class="pregunta-card">
-                        <label class="pregunta-label">
-                            <span class="q-icon">😴</span> 5. ¿Cómo consideras tu descanso nocturno y nivel de estrés?
-                        </label>
-                        <div class="opciones-grid">
-                            <label class="opcion-radio">
-                                <input type="radio" name="descanso" value="0" required>
-                                <span>Duermo 7-8 horas y gestiono conscientemente mis pausas</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="descanso" value="1">
-                                <span>Duermo menos de 6 horas o siento tensión laboral/familiar frecuente</span>
-                            </label>
-                            <label class="opcion-radio">
-                                <input type="radio" name="descanso" value="2">
-                                <span>Insomnio persistente y niveles de estrés muy elevados</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <button type="submit" class="btn-evaluar-semaforo">
-                        🔍 Calcular mi Resultado en el Semáforo
-                    </button>
-                </form>
-
-                <!-- RESULTADO DINÁMICO DEL SEMÁFORO -->
-                <div id="semaforo-resultado" class="semaforo-resultado-panel" style="display: none;">
-                    <!-- Se llena con JavaScript dinámicamente -->
-                </div>
+            <div class="section-header">
+                <span class="section-tag">Prevención &amp; Bioética</span>
+                <h2>Reflexiones del Cardiólogo</h2>
+                <p>Artículos periódicos sobre prevención cardiovascular, humanismo clínico y ética médica. Una mirada profunda más allá del estetoscopio.</p>
             </div>
+
+            <!-- FILTROS DE CATEGORÍA -->
+            <div class="reflexiones-filtros">
+                <button class="filtro-btn active" data-filtro="all">Todos</button>
+                <button class="filtro-btn" data-filtro="prevencion">🫀 Prevención</button>
+                <button class="filtro-btn" data-filtro="bioetica">⚖️ Bioética</button>
+                <button class="filtro-btn" data-filtro="humanismo">🩺 Humanismo Clínico</button>
+            </div>
+
+            <!-- GRID DE ARTÍCULOS -->
+            <div class="reflexiones-grid" id="reflexiones-grid">
+
+                <!-- ═══ ARTÍCULO 1: PREVENCIÓN ═══ -->
+                <article class="reflexion-card" data-categoria="prevencion">
+                    <div class="reflexion-card-top">
+                        <span class="reflexion-badge badge-prevencion">🫀 Prevención</span>
+                        <span class="reflexion-fecha">Noviembre 2026</span>
+                    </div>
+                    <h3 class="reflexion-titulo">Treinta Minutos que Cuidan su Corazón de por Vida</h3>
+                    <p class="reflexion-extracto">Hay suficiente evidencia científica para afirmarlo con convicción: caminar a paso ligero o rápido — según sus condiciones y tolerancia — durante 30 minutos, cinco días a la semana, es una de las formas más poderosas y accesibles de mantener su corazón saludable.</p>
+                    <button class="reflexion-leer-btn" onclick="abrirReflexion('art-01')">Leer reflexión completa →</button>
+
+                    <!-- CONTENIDO COMPLETO (oculto, se abre en modal) -->
+                    <div id="art-01" class="reflexion-modal-body" style="display:none;">
+                        <p>Hay suficiente evidencia científica para afirmarlo con convicción: caminar a paso ligero o rápido — según sus condiciones y tolerancia — durante 30 minutos, cinco días a la semana, es una de las formas más poderosas y accesibles de mantener su corazón saludable.</p>
+                        <p>Los beneficios comienzan antes de lo que imagina. En apenas 8 semanas de constancia, su presión arterial sistólica puede reducirse entre 5 y 7 mmHg, un efecto comparable al de algunos medicamentos antihipertensivos. Esto ocurre porque la caminata mejora la elasticidad de sus arterias y reduce progresivamente el número de latidos por minuto que necesita su corazón para funcionar.</p>
+                        <p>Pero los beneficios van mucho más allá del corazón en sí. Caminar regularmente mejora notablemente su metabolismo: se reflejan cifras más saludables de glucosa en sangre, colesterol total, triglicéridos y una mejor relación entre el colesterol bueno (HDL) y el malo (LDL). Al mismo tiempo, contribuye a reducir la inflamación crónica y el llamado «estrés oxidativo», dos procesos silenciosos que participan activamente en la formación de las placas de aterosclerosis que obstruyen las arterias y que pueden desencadenar un infarto de miocardio o un accidente cerebrovascular (ACV).</p>
+                        <p>A todo esto se suma un beneficio que con frecuencia se subestima: el ejercicio físico regular reduce el estrés psicológico y social, tan presente en el mundo occidental de hoy. Mejora también la capacidad funcional, el control del peso y, con todo ello, su autoestima.</p>
+                        <p><strong>Mi recomendación es sencilla:</strong> use zapatos cómodos, escoja un lugar que le resulte agradable, ponga su música favorita y aprecie el paisaje mientras camina. Convierta esos 30 minutos en un momento de salud y de disfrute. Su corazón se lo agradecerá.</p>
+                        <p><em>— Dr. Gustavo Anzola MuñozTébar, Cardiólogo Clínico | Isla de Margarita</em></p>
+                    </div>
+                </article>
+
+                <!-- ═══ ARTÍCULO 2: BIOÉTICA ═══ -->
+                <article class="reflexion-card" data-categoria="bioetica">
+                    <div class="reflexion-card-top">
+                        <span class="reflexion-badge badge-bioetica">⚖️ Bioética</span>
+                        <span class="reflexion-fecha">Noviembre 2026</span>
+                    </div>
+                    <h3 class="reflexion-titulo">El Consentimiento Informado: un Acto de Respeto, no un Trámite</h3>
+                    <p class="reflexion-extracto">Firmar un papel antes de un procedimiento no es lo mismo que comprender profundamente lo que va a ocurrirle a su cuerpo. La diferencia entre ambas situaciones define la calidad ética de la medicina que recibe.</p>
+                    <button class="reflexion-leer-btn" onclick="abrirReflexion('art-02')">Leer reflexión completa →</button>
+
+                    <div id="art-02" class="reflexion-modal-body" style="display:none;">
+                        <p>En la bioética médica contemporánea, el principio de autonomía ocupa un lugar central: cada persona tiene el derecho inalienable de tomar decisiones informadas sobre su propio cuerpo y su tratamiento. El consentimiento informado nació de esta convicción.</p>
+                        <p>Sin embargo, con frecuencia se ha reducido a un trámite burocrático: una hoja densa en lenguaje técnico, firmada apresuradamente en la sala de espera. Esto no es consentimiento informado; es una cobertura legal que traiciona el espíritu de lo que debería ser.</p>
+                        <p>Un verdadero consentimiento informado requiere tiempo, lenguaje claro y espacio para preguntar. Significa que el médico explica en palabras comprensibles: qué se va a hacer, por qué, qué riesgos existen, qué alternativas hay y qué ocurre si se decide no hacer nada. Y significa que el paciente responde no desde el miedo o la presión, sino desde la comprensión genuina.</p>
+                        <p><strong>En mi práctica cardiológica</strong>, considero que la consulta debe ser un espacio de diálogo real. Ningún paciente debe salir de mi consultorio sin entender su diagnóstico, su tratamiento y sus opciones. La letra pequeña es una señal de alarma; la claridad, una obligación ética.</p>
+                        <p><em>— Dr. Gustavo Anzola MuñozTébar, Cardiólogo Clínico | Bioética Médica</em></p>
+                    </div>
+                </article>
+
+                <!-- ═══ ARTÍCULO 3: HUMANISMO CLÍNICO ═══ -->
+                <article class="reflexion-card" data-categoria="humanismo">
+                    <div class="reflexion-card-top">
+                        <span class="reflexion-badge badge-humanismo">🩺 Humanismo Clínico</span>
+                        <span class="reflexion-fecha">Octubre 2026</span>
+                    </div>
+                    <h3 class="reflexion-titulo">Escuchar el Corazón va más allá del Estetoscopio</h3>
+                    <p class="reflexion-extracto">La tecnología médica avanza a un ritmo extraordinario. Podemos cartografiar el interior de las arterias coronarias con una precisión que habría parecido ciencia ficción hace cuarenta años. Y sin embargo, algo esencial se puede perder en ese progreso.</p>
+                    <button class="reflexion-leer-btn" onclick="abrirReflexion('art-03')">Leer reflexión completa →</button>
+
+                    <div id="art-03" class="reflexion-modal-body" style="display:none;">
+                        <p>La tecnología médica avanza a un ritmo extraordinario. Podemos cartografiar el interior de las arterias coronarias con una precisión que habría parecido ciencia ficción hace cuarenta años. Y sin embargo, algo esencial se puede perder en ese progreso: la escucha humana, profunda y genuina.</p>
+                        <p>Cuando un paciente entra al consultorio, trae consigo mucho más que sus síntomas físicos. Trae sus miedos sobre la muerte, su preocupación por la familia que depende de él, su vergüenza por los hábitos que sabe nocivos pero no ha podido cambiar, su desconfianza acumulada de consultas anteriores donde sintió que no fue visto como persona sino como caso clínico.</p>
+                        <p>La medicina humanista no rechaza la tecnología; la subordina al servicio de la persona. El ecocardiograma más sofisticado no reemplaza la pregunta: «¿Cómo se ha sentido usted emocionalmente este último mes?». Los niveles de colesterol son datos; la historia detrás de por qué ese paciente come lo que come es la clave para cambiarlo realmente.</p>
+                        <p><strong>Cuatro décadas de práctica cardiológica</strong> me han enseñado que los pacientes que se sienten genuinamente escuchados son los que mejor adhieren al tratamiento, los que más preguntan, los que más cambian. La consulta como acto de humanidad es, también, la consulta más clínicamente efectiva.</p>
+                        <p><em>— Dr. Gustavo Anzola MuñozTébar, Cardiólogo Clínico | Bioética Médica</em></p>
+                    </div>
+                </article>
+
+            </div><!-- /reflexiones-grid -->
         </div>
     </section>
+
+    <!-- MODAL DE LECTURA COMPLETA -->
+    <div id="reflexion-modal" class="reflexion-modal-overlay" onclick="cerrarReflexion(event)" style="display:none;">
+        <div class="reflexion-modal-container">
+            <button class="reflexion-modal-close" onclick="cerrarReflexion()">✕ Cerrar</button>
+            <div class="reflexion-modal-badge-row">
+                <span id="modal-badge" class="reflexion-badge"></span>
+                <span id="modal-fecha" class="reflexion-fecha"></span>
+            </div>
+            <h2 id="modal-titulo" class="reflexion-modal-titulo"></h2>
+            <div id="modal-contenido" class="reflexion-modal-contenido"></div>
+        </div>
+    </div>
 
     <!-- SECCIÓN DE SERVICIOS CLÍNICOS -->
     <section id="servicios" class="servicios">
@@ -609,7 +725,7 @@
                                 <option value="Evaluación Preoperatoria / Riesgo Quirúrgico">Evaluación Preoperatoria / Riesgo Quirúrgico</option>
                                 <option value="Electrocardiograma">Electrocardiograma (ECG)</option>
                                 <option value="Chequeo Preventivo Integral">Chequeo Preventivo de Rutina</option>
-                                <option value="Orientación según Semáforo de Hábitos">Orientación según Semáforo de Hábitos</option>
+                                <option value="Evaluación según Resultado SCORE2-LA">Evaluación según Resultado SCORE2-LA</option>
                             </select>
                         </div>
                         <div class="form-group">
